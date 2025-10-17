@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Silsilah Keluarga Apandi Parwanto</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Silsilah Keluarga Apandi Parwanto</h1>
+      <p class="lead">Struktur pohon vertikal klasik — nama saja. Mudah diisi oleh anggota keluarga.</p>
+    </header>
+
+    <main>
+      <div class="controls">
+        <button id="btnAdd">Tambah Anggota</button>
+        <button id="btnExport">Export JSON</button>
+        <label class="import-btn">Import JSON<input id="fileImport" type="file" accept="application/json" /></label>
+        <button id="btnReset">Reset Lokal</button>
+      </div>
+
+      <section id="treeArea" class="tree-area"></section>
+    </main>
+
+    <footer>Data disimpan di browser (localStorage). Bagikan link ini ke keluarga. © Silsilah Keluarga</footer>
+  </div>
+
+  <!-- Modal form -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <h3 id="modalTitle">Tambah Anggota</h3>
+      <form id="personForm">
+        <input type="hidden" id="personId" />
+        <label>Nama lengkap<br/><input id="name" required/></label>
+        <label>Hubungan terhadap... (opsional)<br/>
+          <select id="relationType">
+            <option value="">-- pilih (kosong = berdiri sendiri) --</option>
+            <option value="child_of">Anak dari</option>
+            <option value="parent_of">Orang tua dari</option>
+            <option value="spouse_of">Pasangan dari</option>
+          </select>
+        </label>
+        <label id="relationSelectWrap" class="hidden">Pilih anggota terkait<br/>
+          <select id="relationSelect"></select>
+        </label>
+        <div class="modal-actions">
+          <button type="submit">Simpan</button>
+          <button type="button" id="btnCancel">Batal</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

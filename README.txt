@@ -1,0 +1,1 @@
+Prototipe Silsilah Keluarga v2 - names only. Unggah folder ini ke GitHub atau host sebagai static site (Vercel/Netlify). Data tersimpan di localStorage.

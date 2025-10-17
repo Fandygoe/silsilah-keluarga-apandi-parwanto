@@ -1,0 +1,41 @@
+:root{
+  --bg:#fbf9f4; --card:#ffffff; --accent:#7fb77e; --accent-2:#cfead1; --text:#2b2b2b;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;background:var(--bg);color:var(--text)}
+.wrap{max-width:980px;margin:18px auto;padding:18px}
+header h1{margin:0;font-size:1.6rem;color:var(--accent)}
+.lead{margin:6px 0 14px;color:#4d6b4f}
+
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.controls button, .import-btn{background:var(--card);border:1px solid var(--accent-2);padding:8px 12px;border-radius:8px;cursor:pointer}
+.import-btn input{display:none}
+
+.tree-area{background:transparent;padding:12px;border-radius:8px;min-height:200px}
+.root{display:flex;flex-direction:column;align-items:center;margin:12px 0}
+.card{background:var(--card);border:1px solid var(--accent-2);padding:10px 14px;border-radius:10px;min-width:180px;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,0.05)}
+.card .name{font-weight:600;color:var(--text)}
+
+.children{margin-top:12px;border-left:2px dashed rgba(123,167,123,0.25);padding-left:18px;display:flex;flex-direction:column;gap:10px}
+
+.pair{display:flex;gap:8px;align-items:center}
+.pair .card{min-width:140px}
+
+.controls .small{padding:6px 8px;font-size:0.9rem}
+
+footer{margin-top:18px;font-size:0.85rem;color:#5d6b55;text-align:center}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(0,0,0,0.25);display:flex;align-items:center;justify-content:center;padding:16px}
+.hidden{display:none}
+.modal-card{background:var(--card);padding:16px;border-radius:12px;max-width:420px;width:100%;box-shadow:0 10px 30px rgba(0,0,0,0.12)}
+.modal-card h3{margin:0 0 8px}
+.modal-card form label{display:block;margin-bottom:8px;font-size:0.9rem}
+.modal-card input[type=text], .modal-card select{width:100%;padding:8px;border:1px solid #e6e6e6;border-radius:8px}
+.modal-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:8px}
+.modal-actions button{padding:8px 12px;border-radius:8px;border:1px solid var(--accent-2);background:var(--accent);color:#fff}
+
+@media (max-width:640px){
+  .card{min-width:140px}
+  .pair{flex-direction:column}
+}
